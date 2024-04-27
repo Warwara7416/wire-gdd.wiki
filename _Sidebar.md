@@ -23,3 +23,4 @@
 **Дополнительно**
 
 * [Глоссарий](https://github.com/Warwara7416/wire-gdd/wiki/Глоссарий)
+* [Шаблон документа для игровой механики](https://github.com/Warwara7416/wire-gdd/wiki/Шаблон-для-игровой-механики)
