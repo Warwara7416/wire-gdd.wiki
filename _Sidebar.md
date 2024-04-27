@@ -16,6 +16,10 @@
 * [RJ-45](https://github.com/Warwara7416/wire-gdd/wiki/RJ-45)
 * [Тестер](https://github.com/Warwara7416/wire-gdd/wiki/Тестер)
 
+**Механики**
+
+* [Подключение портов](https://github.com/Warwara7416/wire-gdd/wiki/Подключение-портов)
+
 **Дополнительно**
 
 * [Глоссарий](https://github.com/Warwara7416/wire-gdd/wiki/Глоссарий)
