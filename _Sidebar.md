@@ -1,0 +1,15 @@
+**Питч-документ**
+
+* [Общее описание игры](https://github.com/Warwara7416/wire-gdd/wiki/Описание-игры-Wire)
+
+**Игровые элементы**
+
+* [Кабель питания](https://github.com/Warwara7416/wire-gdd/wiki/Кабель-питания)
+* [Коммутатор](https://github.com/Warwara7416/wire-gdd/wiki/Коммутатор)
+* [Выключатель](https://github.com/Warwara7416/wire-gdd/wiki/Выключатель)
+* [Журнал заданий](https://github.com/Warwara7416/wire-gdd/wiki/Журнал-заданий)
+* [Лампочки](https://github.com/Warwara7416/wire-gdd/wiki/Лампочки)
+* [Иконки устройств](https://github.com/Warwara7416/wire-gdd/wiki/Иконки-устройств)
+* [Инструмент для обжимки кабеля](https://github.com/Warwara7416/wire-gdd/wiki/Инструмент-для-обжима-кабеля)
+* [RJ-45]()
+* [Тестер](https://github.com/Warwara7416/wire-gdd/wiki/Тестер)
