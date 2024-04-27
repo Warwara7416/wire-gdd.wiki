@@ -1,4 +1,4 @@
-* [Главная страница](https://github.com/Warwara7416/wire-gdd/wiki/Главная-страница)
+* [Главная страница](https://github.com/Warwara7416/wire-gdd/wiki/Home)
 
 **Питч-документ**
 
