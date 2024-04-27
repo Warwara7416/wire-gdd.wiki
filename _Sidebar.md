@@ -13,3 +13,7 @@
 * [Инструмент для обжимки кабеля](https://github.com/Warwara7416/wire-gdd/wiki/Инструмент-для-обжима-кабеля)
 * [RJ-45](https://github.com/Warwara7416/wire-gdd/wiki/RJ-45)
 * [Тестер](https://github.com/Warwara7416/wire-gdd/wiki/Тестер)
+
+**Дополнительно**
+
+* [Глоссарий](https://github.com/Warwara7416/wire-gdd/wiki/Глоссарий)
