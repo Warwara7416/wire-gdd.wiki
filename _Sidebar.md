@@ -1,5 +1,3 @@
-* [Главная страница](https://github.com/Warwara7416/wire-gdd/wiki/Главная-страница)
-
 **Питч-документ**
 
 * [Общее описание игры](https://github.com/Warwara7416/wire-gdd/wiki/Описание-игры-Wire)
