@@ -19,6 +19,7 @@
 **Механики**
 
 * [Подключение портов](https://github.com/Warwara7416/wire-gdd/wiki/Подключение-портов)
+* [Работа тестера](https://github.com/Warwara7416/wire-gdd/wiki/Работа-тестера)
 
 **Дополнительно**
 
