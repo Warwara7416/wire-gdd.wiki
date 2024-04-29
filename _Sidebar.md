@@ -22,6 +22,7 @@
 * [Работа тестера](https://github.com/Warwara7416/wire-gdd/wiki/Работа-тестера)
 * [Работа лампочек](https://github.com/Warwara7416/wire-gdd/wiki/Работа-лампочек)
 * [Работа журнала заданий](https://github.com/Warwara7416/wire-gdd/wiki/Работа-журнала-заданий)
+* [Работа обжима кабеля](https://github.com/Warwara7416/wire-gdd/wiki/Работа-обжима-кабеля)
 
 **Дополнительно**
 
