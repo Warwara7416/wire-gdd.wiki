@@ -20,6 +20,7 @@
 
 * [Подключение портов](https://github.com/Warwara7416/wire-gdd/wiki/Подключение-портов)
 * [Работа тестера](https://github.com/Warwara7416/wire-gdd/wiki/Работа-тестера)
+* [Работа лампочек](https://github.com/Warwara7416/wire-gdd/wiki/Работа-лампочек)
 
 **Дополнительно**
 
