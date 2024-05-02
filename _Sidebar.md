@@ -23,6 +23,7 @@
 * [Работа лампочек](https://github.com/Warwara7416/wire-gdd/wiki/Работа-лампочек)
 * [Работа журнала заданий](https://github.com/Warwara7416/wire-gdd/wiki/Работа-журнала-заданий)
 * [Работа обжима кабеля](https://github.com/Warwara7416/wire-gdd/wiki/Работа-обжима-кабеля)
+* [Работа выключателя](https://github.com/Warwara7416/wire-gdd/wiki/Работа-выключателя)
 
 **Дополнительно**
 
